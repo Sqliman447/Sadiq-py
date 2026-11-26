@@ -1,7 +1,7 @@
 Hello, I'm Sadiq
+
 About Me
 I'm an aspiring Python developer passionate about technology and programming.
-
 I'm currently building my skills in:
 Python Programming
 Linux
