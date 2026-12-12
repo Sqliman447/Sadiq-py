@@ -1,22 +1,15 @@
-Hello, I'm Sadiq
+# Hi, I'm Sadiq 👋
 
-About Me
-I'm an aspiring Python developer passionate about technology and programming.
-I'm currently building my skills in:
-Python Programming,
-Linux,
-Cybersecurity,
-Artificial Intelligence
+I'm learning cybersecurity by building things. My first project is a secure authentication API in Python.
 
-My Learning Journey
-This repository contains my Python practice exercise, experiments, and beginner projects as i grow as a developer.
+## Featured project
 
-My Goals
-Become a skilled Python developer.
-improve my problem-solving abilities.
-Learn Linux and Cybersecurity.
-Build Practical software projects.
+**[secure-auth-api](https://github.com/Sqliman447/secure-auth-api)**: registration, login lockout, JWT and refresh-token sessions, password reset and role-based access, protected by 17 automated tests.
 
-Connect With Me
-Welcome to my learning journey Thanks for visiting my repository!
-Building a secure authentication API
+## What I work with
+
+Python · FastAPI · Git and GitHub · Argon2 and JWT · pytest
+
+## What I'm learning next
+
+Web application security, network scanning and writing security reports.
